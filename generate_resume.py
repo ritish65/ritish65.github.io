@@ -9,7 +9,7 @@ Run:  python generate_resume.py
 # ---------------------------------------------------------------- content
 
 NAME = "RITISH KHANDELWAL"
-CONTACT = "ritishkhandelwal89@gmail.com  |  +91-7023188378  |  linkedin.com/in/ritish-khandelwal-96851a1ab  |  ritish65.github.io/portfolio"
+CONTACT = "ritishkhandelwal89@gmail.com  |  +91-7023188378  |  linkedin.com/in/ritish-khandelwal-96851a1ab  |  ritish65.github.io"
 HEADLINE = "AI Engineer — GenAI, Agentic Systems, LLM Infrastructure"
 
 SUMMARY = (
