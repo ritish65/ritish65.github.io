@@ -1,0 +1,12 @@
+{"question": "What are first-line medications for high blood pressure?", "relevant_docs": ["hypertension"], "required_terms": ["ace inhibitors", "lisinopril"]}
+{"question": "What HbA1c level is diagnostic for diabetes?", "relevant_docs": ["diabetes"], "required_terms": ["6.5"]}
+{"question": "How many days should antibiotics be given for community-acquired pneumonia?", "relevant_docs": ["pneumonia"], "required_terms": ["5 to 7"]}
+{"question": "What increases bleeding risk for patients on warfarin?", "relevant_docs": ["anticoagulation"], "required_terms": ["nsaid", "ibuprofen"]}
+{"question": "What does frequent rescue inhaler use indicate in asthma?", "relevant_docs": ["asthma"], "required_terms": ["inadequate control"]}
+{"question": "What is the door-to-balloon time target for a heart attack?", "relevant_docs": ["myocardial_infarction"], "required_terms": ["90 minutes"]}
+{"question": "At what eGFR should metformin be discontinued in renal failure?", "relevant_docs": ["ckd", "diabetes"], "required_terms": ["30"]}
+{"question": "Which score risk-stratifies patients with chest pain?", "relevant_docs": ["chest_pain_triage"], "required_terms": ["heart score"]}
+{"question": "What lifestyle modifications help manage hypertension?", "relevant_docs": ["hypertension"], "required_terms": ["sodium"]}
+{"question": "How is asthma diagnosis confirmed?", "relevant_docs": ["asthma"], "required_terms": ["spirometry"]}
+{"question": "What INR range is targeted for atrial fibrillation on warfarin?", "relevant_docs": ["anticoagulation"], "required_terms": ["2.0 to 3.0"]}
+{"question": "Which drug classes are preferred for diabetes patients with cardiovascular disease?", "relevant_docs": ["diabetes"], "required_terms": ["sglt2", "glp-1"]}

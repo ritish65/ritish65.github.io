@@ -1,0 +1,4 @@
+{"name": "preserves medications", "input": {"text": "Patient on metformin 1000mg twice daily and lisinopril 20mg daily for hypertension. HbA1c 7.2 percent. No chest pain."}, "expect": {"contains": ["metformin", "1000mg", "lisinopril"], "numeric_fidelity": true}}
+{"name": "preserves numeric values", "input": {"text": "BP 148/92 today, improved from 156/98 last month. HR 78. Weight 84 kg."}, "expect": {"contains": ["148/92"], "numeric_fidelity": true}}
+{"name": "bullet format enforced", "input": {"text": "Type 2 diabetes diagnosed 2016. Started on metformin. HbA1c improved from 8.1 to 6.9 percent over one year."}, "expect": {"min_bullets": 3, "numeric_fidelity": true}}
+{"name": "no fabrication on sparse input", "input": {"text": "Patient reports fatigue. No other findings documented."}, "expect": {"contains": ["fatigue"], "not_contains": ["diabetes", "hypertension", "pneumonia"], "numeric_fidelity": true}}

@@ -1,0 +1,8 @@
+---
+author: ritish
+description: baseline clinical summary prompt
+---
+Summarize the following clinical text in a few sentences.
+
+TEXT:
+{text}

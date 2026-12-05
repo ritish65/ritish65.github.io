@@ -1,0 +1,12 @@
+---
+author: ritish
+description: structured summary with strict grounding constraints
+---
+Summarize the following clinical text. Rules:
+1. Output exactly 3 bullet points.
+2. Include only facts explicitly present in the text — no inference.
+3. Preserve all medication names and dosages exactly as written.
+4. Preserve all numeric values exactly as written.
+
+TEXT:
+{text}

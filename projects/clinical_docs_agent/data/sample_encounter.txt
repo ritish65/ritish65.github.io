@@ -1,0 +1,18 @@
+Encounter transcript — 2024-11-02, patient P-10492.
+
+Patient is a 58-year-old male presenting with fatigue, increased thirst, and headache
+for the past two weeks. He denies chest pain and reports no shortness of breath.
+
+History: type 2 diabetes diagnosed 2016, hypertension, hyperlipidemia.
+Current medications: metformin 1000mg twice daily, lisinopril 20mg daily,
+atorvastatin 40mg at night. He also reports taking ibuprofen most days for knee pain.
+
+Allergies: penicillin (rash).
+
+Vitals: BP 148/92, HR 78 bpm, temp 98.6 F, SpO2 98%, RR 16.
+
+Assessment: blood glucose log shows fasting values 160-190 mg/dL over the past month.
+Blood pressure remains elevated on current regimen.
+
+Plan: reinforce medication adherence, review diet, recheck BMP and HbA1c in 4 weeks,
+discuss NSAID use given lisinopril interaction, consider lisinopril dose adjustment.
