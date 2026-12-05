@@ -47,9 +47,9 @@ Other spots are marked with `TODO` / `NOTE` comments in `index.html`.
 
 ## Deployment — LIVE
 
-**Live at: https://ritish65.github.io/portfolio/** (GitHub Pages, auto-deploys on every push to `main`)
+**Live at: https://ritish65.github.io/** (GitHub Pages, auto-deploys on every push to `main`)
 
-Repo: https://github.com/ritish65/portfolio
+Repo: https://github.com/ritish65/ritish65.github.io
 
 To update: edit files → `git add -A && git commit -m "..." && git push` — the site redeploys in ~1 minute.
 

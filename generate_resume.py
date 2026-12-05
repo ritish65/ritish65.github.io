@@ -210,7 +210,7 @@ def main():
             pdf.y -= 1.5
 
     # projects
-    section_header(pdf, "Selected AI Projects  (all runnable, tested — github.com/ritish65/portfolio)")
+    section_header(pdf, "Selected AI Projects  (all runnable, tested — github.com/ritish65/ritish65.github.io)")
     for title, desc in PROJECTS:
         pdf.text(MARGIN, pdf.y, title, 9.4, FONT_BOLD)
         pdf.y -= 11.5
