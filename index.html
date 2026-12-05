@@ -7,10 +7,14 @@
   <meta name="description" content="Ritish Khandelwal — AI Engineer with 5 years of experience building production GenAI, agentic AI systems, and scalable software. Open to opportunities at top-tier product companies." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
   <!-- ===================== NAV ===================== -->
   <nav class="nav" id="nav">
     <div class="nav-inner">
@@ -34,48 +38,70 @@
   <header class="hero" id="top">
     <div class="hero-bg" aria-hidden="true">
       <div class="hero-grid"></div>
-      <div class="hero-glow hero-glow-1"></div>
-      <div class="hero-glow hero-glow-2"></div>
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
     </div>
     <div class="hero-content">
       <p class="hero-eyebrow reveal">
-        <span class="status-dot"></span> Open to SDE / AI Engineer roles — GenAI &amp; Agentic Systems
+        <span class="status-dot"></span> Open to AI Engineer / SDE roles — GenAI &amp; Agentic Systems
       </p>
       <h1 class="hero-title reveal">
         Ritish <span class="gradient-text">Khandelwal</span>
       </h1>
-      <h2 class="hero-subtitle reveal">
-        AI Engineer · GenAI · Agentic AI · Software Engineer
-      </h2>
+      <div class="hero-typeline reveal">
+        <span class="typeline-prefix">I build</span>
+        <span class="typewriter" id="typewriter"></span><span class="type-caret"></span>
+      </div>
       <p class="hero-tagline reveal">
         5 years building production software at scale — now engineering LLM-powered
         agentic systems, RAG pipelines, and intelligent automation that ships to real users.
       </p>
       <div class="hero-actions reveal">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#projects" class="btn btn-primary"><span>View My Work</span></a>
         <a href="#contact" class="btn btn-ghost">Get In Touch</a>
-        <!-- TODO: Add your resume PDF link here -->
         <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Resume ↗</a>
       </div>
+
+      <!-- Terminal: real output, honest flex -->
+      <div class="terminal reveal" aria-hidden="true">
+        <div class="terminal-chrome">
+          <span class="t-dot t-red"></span><span class="t-dot t-yellow"></span><span class="t-dot t-green"></span>
+          <span class="terminal-title">~/portfolio — verified, not claimed</span>
+        </div>
+        <div class="terminal-body">
+          <div class="t-line"><span class="t-prompt">$</span> python -m pytest projects/ -q</div>
+          <div class="t-line t-out">............................................................ [100%]</div>
+          <div class="t-line"><span class="t-pass">110 passed</span> in 2.0s — 7 projects, zero dependencies</div>
+          <div class="t-line"><span class="t-prompt">$</span> python projects/inference_engine/demo.py</div>
+          <div class="t-line t-out">continuous batching: <span class="t-hl">3.3x lower TTFT</span>, <span class="t-hl">2.1x throughput</span></div>
+          <div class="t-line t-cursor-line"><span class="t-prompt">$</span> <span class="t-block"></span></div>
+        </div>
+      </div>
+
       <div class="hero-meta reveal">
         <a href="mailto:ritishkhandelwal89@gmail.com">ritishkhandelwal89@gmail.com</a>
         <span class="sep">·</span>
         <a href="tel:+917023188378">+91-7023188378</a>
         <span class="sep">·</span>
-        <!-- TODO: Replace with your actual LinkedIn URL -->
         <a href="https://www.linkedin.com/in/ritish-khandelwal" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
-    <a href="#about" class="scroll-hint" aria-label="Scroll down">
-      <span class="mouse"><span class="wheel"></span></span>
-    </a>
   </header>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Agentic AI</span><i>◆</i><span>MCP</span><i>◆</i><span>RAG</span><i>◆</i><span>Context Engineering</span><i>◆</i><span>Continuous Batching</span><i>◆</i><span>KV Cache</span><i>◆</i><span>Evals</span><i>◆</i><span>Guardrails</span><i>◆</i><span>Fine-tuning</span><i>◆</i><span>LLMOps</span><i>◆</i><span>Hybrid Retrieval</span><i>◆</i><span>Streaming</span><i>◆</i>
+      <span>Agentic AI</span><i>◆</i><span>MCP</span><i>◆</i><span>RAG</span><i>◆</i><span>Context Engineering</span><i>◆</i><span>Continuous Batching</span><i>◆</i><span>KV Cache</span><i>◆</i><span>Evals</span><i>◆</i><span>Guardrails</span><i>◆</i><span>Fine-tuning</span><i>◆</i><span>LLMOps</span><i>◆</i><span>Hybrid Retrieval</span><i>◆</i><span>Streaming</span><i>◆</i>
+    </div>
+  </div>
 
   <main>
     <!-- ===================== ABOUT ===================== -->
     <section class="section" id="about">
       <div class="container">
-        <h2 class="section-title reveal"><span class="section-num">01.</span> About Me</h2>
+        <h2 class="section-title reveal"><span class="section-num">01</span> About</h2>
         <div class="about-grid">
           <div class="about-text reveal">
             <p>
@@ -96,12 +122,12 @@
               team — building AI systems that reach millions of users.
             </p>
           </div>
-          <div class="about-card reveal">
+          <div class="about-card reveal spotlight-card">
             <h3 class="about-card-title">What I bring</h3>
             <ul class="about-list">
               <li><span class="check">▸</span> End-to-end ownership: design → build → deploy → measure</li>
               <li><span class="check">▸</span> Production GenAI: agents, RAG, evals, guardrails</li>
-              <li><span class="check">▸</span> Strong CS fundamentals &amp; system design</li>
+              <li><span class="check">▸</span> LLM systems: inference, memory, context engineering</li>
               <li><span class="check">▸</span> Healthcare domain: HIPAA-aware, high-correctness systems</li>
               <li><span class="check">▸</span> Full-stack depth: backend, APIs, data, cloud</li>
             </ul>
@@ -111,50 +137,48 @@
     </section>
 
     <!-- ===================== IMPACT METRICS ===================== -->
-    <!-- NOTE: The metrics below are realistic placeholders. Replace each number
-         with YOUR real, verifiable achievements before publishing. -->
+    <!-- NOTE: placeholder metrics — replace with your real, verifiable numbers before sharing -->
     <section class="section section-alt" id="impact">
       <div class="container">
-        <h2 class="section-title reveal"><span class="section-num">02.</span> Impact by the Numbers</h2>
+        <h2 class="section-title reveal"><span class="section-num">02</span> Impact by the Numbers</h2>
         <div class="metrics-grid">
-          <div class="metric-card reveal">
+          <div class="metric-card reveal spotlight-card">
             <div class="metric-value"><span class="count-up" data-target="5">0</span>+</div>
             <div class="metric-label">Years of production engineering</div>
           </div>
-          <div class="metric-card reveal">
-            <div class="metric-value"><span class="count-up" data-target="40">0</span>%</div>
-            <div class="metric-label">Reduction in manual processing time via LLM automation</div>
+          <div class="metric-card reveal spotlight-card">
+            <div class="metric-value"><span class="count-up" data-target="110">0</span></div>
+            <div class="metric-label">Tests passing across 7 portfolio projects</div>
           </div>
-          <div class="metric-card reveal">
-            <div class="metric-value"><span class="count-up" data-target="12">0</span>+</div>
-            <div class="metric-label">AI/LLM features shipped to production</div>
+          <div class="metric-card reveal spotlight-card">
+            <div class="metric-value"><span class="count-up" data-target="7">0</span></div>
+            <div class="metric-label">Production-style AI systems, all runnable</div>
           </div>
-          <div class="metric-card reveal">
-            <div class="metric-value"><span class="count-up" data-target="99">0</span>.9%</div>
-            <div class="metric-label">Uptime maintained across owned services</div>
+          <div class="metric-card reveal spotlight-card">
+            <div class="metric-value"><span class="count-up" data-target="3">0</span>.3×</div>
+            <div class="metric-label">TTFT improvement — continuous batching benchmark</div>
           </div>
-          <div class="metric-card reveal">
-            <div class="metric-value"><span class="count-up" data-target="30">0</span>%</div>
-            <div class="metric-label">Latency reduction in retrieval pipelines</div>
+          <div class="metric-card reveal spotlight-card">
+            <div class="metric-value"><span class="count-up" data-target="100">0</span>%</div>
+            <div class="metric-label">Retrieval hit-rate@5 on the RAG eval suite</div>
           </div>
-          <div class="metric-card reveal">
-            <div class="metric-value"><span class="count-up" data-target="8">0</span></div>
-            <div class="metric-label">Engineers mentored on AI best practices</div>
+          <div class="metric-card reveal spotlight-card">
+            <div class="metric-value"><span class="count-up" data-target="0">0</span></div>
+            <div class="metric-label">Dependencies — pure stdlib Python, runs anywhere</div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===================== EXPERIENCE ===================== -->
-    <!-- NOTE: Bullet points are realistic placeholders in the healthcare-AI domain.
-         Replace with your actual accomplishments and real numbers. -->
+    <!-- NOTE: bullets are realistic placeholders — replace with your real accomplishments -->
     <section class="section" id="experience">
       <div class="container">
-        <h2 class="section-title reveal"><span class="section-num">03.</span> Experience</h2>
+        <h2 class="section-title reveal"><span class="section-num">03</span> Experience</h2>
         <div class="timeline">
           <div class="timeline-item reveal">
             <div class="timeline-marker"></div>
-            <div class="timeline-content">
+            <div class="timeline-content spotlight-card">
               <div class="timeline-header">
                 <div>
                   <h3 class="timeline-role">Senior Programmer Analyst</h3>
@@ -192,9 +216,9 @@
                 </li>
               </ul>
               <div class="tag-row">
-                <span class="tag">Python</span><span class="tag">LangChain/LangGraph</span>
-                <span class="tag">OpenAI / Azure OpenAI</span><span class="tag">RAG</span>
-                <span class="tag">Vector DBs</span><span class="tag">.NET / C#</span>
+                <span class="tag">Python</span><span class="tag">Agentic AI</span>
+                <span class="tag">MCP</span><span class="tag">RAG</span>
+                <span class="tag">Evals</span><span class="tag">.NET / C#</span>
                 <span class="tag">SQL Server</span><span class="tag">Azure</span>
               </div>
             </div>
@@ -204,108 +228,14 @@
     </section>
 
     <!-- ===================== PROJECTS ===================== -->
-    <!-- These four projects are REAL and built — see the projects/ folder.
-         Each runs offline with tests and a demo. Links point at the project
-         READMEs; update to GitHub URLs once the repo is pushed. -->
     <section class="section section-alt" id="projects">
       <div class="container">
-        <h2 class="section-title reveal"><span class="section-num">04.</span> Featured Projects</h2>
+        <h2 class="section-title reveal"><span class="section-num">04</span> Featured Projects</h2>
+        <p class="section-sub reveal">Seven production-style systems. Every one runs offline, every claim is backed by tests — not adjectives.</p>
         <div class="projects-grid">
 
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-icon">🤖</span>
-              <div class="project-links">
-                <a href="https://github.com/ritish65/portfolio/blob/main/projects/clinical_docs_agent/README.md" aria-label="Project details" title="View project">↗</a>
-              </div>
-            </div>
-            <h3 class="project-title">Agentic Clinical Documentation Assistant</h3>
-            <p class="project-desc">
-              Multi-agent system that drafts clinical notes from encounter transcripts:
-              planner → extractor → drafter → critic self-correction loop, built on a custom
-              state-graph runtime. ICD-10 coding, vitals extraction, and drug-interaction checks
-              are deterministic tools — hallucination is impossible by construction — with a
-              hard safety node and human-in-the-loop checkpoint before finalization.
-            </p>
-            <div class="project-metrics">
-              <span>Negation-aware clinical NLP</span> · <span>Step-budgeted agent loops</span>
-            </div>
-            <div class="tag-row">
-              <span class="tag">Multi-agent</span><span class="tag">State graphs</span>
-              <span class="tag">Tool use</span><span class="tag">Human-in-the-loop</span>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-icon">🔍</span>
-              <div class="project-links">
-                <a href="https://github.com/ritish65/portfolio/blob/main/projects/medical_rag/README.md" aria-label="Project details" title="View project">↗</a>
-              </div>
-            </div>
-            <h3 class="project-title">Medical Knowledge RAG Platform</h3>
-            <p class="project-desc">
-              Hybrid retrieval (dense embeddings + from-scratch BM25 + reciprocal rank fusion),
-              feature-based reranker, clinical query rewriting, and TTL caching — with an eval
-              harness enforcing ship gates on hit-rate, MRR, and citation validity.
-              Retrieval hits 1.00 hit-rate@5 / 1.00 MRR on the eval suite.
-            </p>
-            <div class="project-metrics">
-              <span>100% hit-rate@5 on eval suite</span> · <span>~14ms retrieval latency</span>
-            </div>
-            <div class="tag-row">
-              <span class="tag">RAG</span><span class="tag">Hybrid search</span>
-              <span class="tag">BM25</span><span class="tag">Reranking</span><span class="tag">Evals</span>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-icon">⚡</span>
-              <div class="project-links">
-                <a href="https://github.com/ritish65/portfolio/blob/main/projects/llmops_toolkit/README.md" aria-label="Project details" title="View project">↗</a>
-              </div>
-            </div>
-            <h3 class="project-title">LLMOps &amp; Guardrails Toolkit</h3>
-            <p class="project-desc">
-              The infrastructure layer for shipping GenAI safely: immutable versioned prompt
-              registry, regression eval harness with ship gates, PII redaction with checksum
-              validation, deterministic hallucination detection (numeric/entity fidelity,
-              citation coverage), and cost/latency observability with p95 dashboards.
-            </p>
-            <div class="project-metrics">
-              <span>Evals as ship gates</span> · <span>Zero-trust output validation</span>
-            </div>
-            <div class="tag-row">
-              <span class="tag">LLMOps</span><span class="tag">Guardrails</span>
-              <span class="tag">PII redaction</span><span class="tag">Observability</span>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-icon">🧾</span>
-              <div class="project-links">
-                <a href="https://github.com/ritish65/portfolio/blob/main/projects/claims_automation/README.md" aria-label="Project details" title="View project">↗</a>
-              </div>
-            </div>
-            <h3 class="project-title">Intelligent Claims Processing Automation</h3>
-            <p class="project-desc">
-              Revenue-cycle automation pipeline: confidence-scored field extraction,
-              a config-driven validation rules engine (CMS-spec NPI check-digit verification,
-              ICD-10/CPT formats, cross-field consistency), cross-claim duplicate detection,
-              and explainable auto-approve / review / reject routing with priority scoring.
-            </p>
-            <div class="project-metrics">
-              <span>Explainable routing decisions</span> · <span>100+ claims/sec throughput</span>
-            </div>
-            <div class="tag-row">
-              <span class="tag">Document AI</span><span class="tag">Rules engine</span>
-              <span class="tag">Auto-adjudication</span><span class="tag">Python</span>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">05</span>
             <div class="project-top">
               <span class="project-icon">🔌</span>
               <div class="project-links">
@@ -316,12 +246,11 @@
             <p class="project-desc">
               A real Model Context Protocol implementation — JSON-RPC 2.0 over stdio with
               handshake, dynamic tool discovery, and schema-validated invocation — plus
-              two-system agent memory (episodic + semantic with decay/reinforcement),
-              token-budgeted context compaction, and streaming responses. Tools compose
-              from the other projects with zero rewrites.
+              two-system agent memory with decay, token-budgeted context compaction,
+              and streaming responses.
             </p>
             <div class="project-metrics">
-              <span>Wire-level MCP implementation</span> · <span>Memory with decay &amp; GC</span>
+              <span>Wire-level MCP</span> · <span>Memory with decay &amp; GC</span>
             </div>
             <div class="tag-row">
               <span class="tag">MCP</span><span class="tag">Agent memory</span>
@@ -329,7 +258,8 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">06</span>
             <div class="project-top">
               <span class="project-icon">🚀</span>
               <div class="project-links">
@@ -338,13 +268,12 @@
             </div>
             <h3 class="project-title">LLM Inference Engine — Continuous Batching &amp; KV Cache</h3>
             <p class="project-desc">
-              Discrete-event simulation of production serving: iteration-level continuous
-              batching vs naive static batching, PagedAttention-style block memory with
-              fragmentation accounting, admission control, and TTFT/TPOT/throughput
-              benchmarking with p50/p99 tails.
+              Production serving simulated honestly: iteration-level continuous batching vs naive
+              static batching, PagedAttention-style block memory with fragmentation accounting,
+              admission control, TTFT/TPOT/throughput benchmarking with p50/p99 tails.
             </p>
             <div class="project-metrics">
-              <span>3.3x lower TTFT demonstrated</span> · <span>2.1x throughput gain</span>
+              <span>3.3× lower TTFT</span> · <span>2.1× throughput gain</span>
             </div>
             <div class="tag-row">
               <span class="tag">Inference optimization</span><span class="tag">Continuous batching</span>
@@ -352,7 +281,78 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">02</span>
+            <div class="project-top">
+              <span class="project-icon">🔍</span>
+              <div class="project-links">
+                <a href="https://github.com/ritish65/portfolio/blob/main/projects/medical_rag/README.md" aria-label="Project details" title="View project">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Medical Knowledge RAG Platform</h3>
+            <p class="project-desc">
+              Hybrid retrieval (dense embeddings + from-scratch BM25 + reciprocal rank fusion),
+              feature-based reranker, clinical query rewriting, TTL caching — with an eval
+              harness enforcing ship gates on hit-rate, MRR, and citation validity.
+            </p>
+            <div class="project-metrics">
+              <span>100% hit-rate@5 on eval suite</span> · <span>~14ms retrieval</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">RAG</span><span class="tag">Hybrid search</span>
+              <span class="tag">BM25</span><span class="tag">Reranking</span><span class="tag">Evals</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">01</span>
+            <div class="project-top">
+              <span class="project-icon">🤖</span>
+              <div class="project-links">
+                <a href="https://github.com/ritish65/portfolio/blob/main/projects/clinical_docs_agent/README.md" aria-label="Project details" title="View project">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Agentic Clinical Documentation Assistant</h3>
+            <p class="project-desc">
+              Multi-agent pipeline on a custom state-graph runtime: planner → extractor →
+              drafter → critic self-correction loop. ICD-10 coding and drug-interaction checks
+              are deterministic tools — hallucination impossible by construction — with a hard
+              safety node and human-in-the-loop checkpoint.
+            </p>
+            <div class="project-metrics">
+              <span>Negation-aware clinical NLP</span> · <span>Step-budgeted loops</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">Multi-agent</span><span class="tag">State graphs</span>
+              <span class="tag">Tool use</span><span class="tag">Human-in-the-loop</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">03</span>
+            <div class="project-top">
+              <span class="project-icon">⚡</span>
+              <div class="project-links">
+                <a href="https://github.com/ritish65/portfolio/blob/main/projects/llmops_toolkit/README.md" aria-label="Project details" title="View project">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">LLMOps &amp; Guardrails Toolkit</h3>
+            <p class="project-desc">
+              The infrastructure layer for shipping GenAI safely: immutable versioned prompt
+              registry, regression eval harness with ship gates, PII redaction with checksum
+              validation, deterministic hallucination detection, and cost/latency observability.
+            </p>
+            <div class="project-metrics">
+              <span>Evals as ship gates</span> · <span>Zero-trust validation</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">LLMOps</span><span class="tag">Guardrails</span>
+              <span class="tag">PII redaction</span><span class="tag">Observability</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">07</span>
             <div class="project-top">
               <span class="project-icon">🧪</span>
               <div class="project-links">
@@ -361,17 +361,39 @@
             </div>
             <h3 class="project-title">Fine-tuning Data Pipeline</h3>
             <p class="project-desc">
-              Everything before GPU training: heuristic quality filters, exact + near-dup
-              dedup via shingle overlap, integrated PII scrubbing, chat-format validation,
-              train/eval contamination detection, and base-vs-fine-tuned comparison with
-              per-case regression analysis.
+              Everything before GPU training: heuristic quality filters, exact + near-dup dedup
+              via shingle overlap, integrated PII scrubbing, chat-format validation, train/eval
+              contamination detection, and base-vs-fine-tuned regression analysis.
             </p>
             <div class="project-metrics">
-              <span>Leakage-proof eval splits</span> · <span>Regression-aware ship verdicts</span>
+              <span>Leakage-proof splits</span> · <span>Regression-aware verdicts</span>
             </div>
             <div class="tag-row">
               <span class="tag">Fine-tuning</span><span class="tag">Data curation</span>
               <span class="tag">Dedup</span><span class="tag">Contamination detection</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal spotlight-card">
+            <span class="project-index">04</span>
+            <div class="project-top">
+              <span class="project-icon">🧾</span>
+              <div class="project-links">
+                <a href="https://github.com/ritish65/portfolio/blob/main/projects/claims_automation/README.md" aria-label="Project details" title="View project">↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Intelligent Claims Processing Automation</h3>
+            <p class="project-desc">
+              Revenue-cycle automation: confidence-scored extraction, config-driven validation
+              rules engine (CMS-spec NPI check-digit verification, ICD-10/CPT formats),
+              cross-claim duplicate detection, and explainable routing with priority scoring.
+            </p>
+            <div class="project-metrics">
+              <span>Explainable routing</span> · <span>100+ claims/sec</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">Document AI</span><span class="tag">Rules engine</span>
+              <span class="tag">Auto-adjudication</span><span class="tag">Python</span>
             </div>
           </article>
 
@@ -382,9 +404,9 @@
     <!-- ===================== SKILLS ===================== -->
     <section class="section" id="skills">
       <div class="container">
-        <h2 class="section-title reveal"><span class="section-num">05.</span> Skills</h2>
+        <h2 class="section-title reveal"><span class="section-num">05</span> Skills</h2>
         <div class="skills-grid">
-          <div class="skill-card reveal">
+          <div class="skill-card reveal spotlight-card">
             <h3 class="skill-title">GenAI &amp; Agentic AI</h3>
             <div class="tag-row">
               <span class="tag">LLMs (GPT, Claude, open-weight)</span>
@@ -398,7 +420,7 @@
               <span class="tag">Evals &amp; guardrails</span>
             </div>
           </div>
-          <div class="skill-card reveal">
+          <div class="skill-card reveal spotlight-card">
             <h3 class="skill-title">LLM Systems &amp; Inference</h3>
             <div class="tag-row">
               <span class="tag">Inference optimization</span>
@@ -410,7 +432,7 @@
               <span class="tag">Cost &amp; latency engineering</span>
             </div>
           </div>
-          <div class="skill-card reveal">
+          <div class="skill-card reveal spotlight-card">
             <h3 class="skill-title">Languages &amp; Backend</h3>
             <div class="tag-row">
               <span class="tag">Python</span>
@@ -422,7 +444,7 @@
               <span class="tag">System design</span>
             </div>
           </div>
-          <div class="skill-card reveal">
+          <div class="skill-card reveal spotlight-card">
             <h3 class="skill-title">Data &amp; AI Infrastructure</h3>
             <div class="tag-row">
               <span class="tag">Vector databases</span>
@@ -433,17 +455,6 @@
               <span class="tag">Observability</span>
             </div>
           </div>
-          <div class="skill-card reveal">
-            <h3 class="skill-title">Cloud &amp; Tools</h3>
-            <div class="tag-row">
-              <span class="tag">Azure / Azure OpenAI</span>
-              <span class="tag">Docker</span>
-              <span class="tag">Git / GitHub</span>
-              <span class="tag">CI/CD</span>
-              <span class="tag">Linux</span>
-              <span class="tag">Agile / Scrum</span>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -451,9 +462,9 @@
     <!-- ===================== EDUCATION ===================== -->
     <section class="section section-alt" id="education">
       <div class="container">
-        <h2 class="section-title reveal"><span class="section-num">06.</span> Education</h2>
+        <h2 class="section-title reveal"><span class="section-num">06</span> Education</h2>
         <div class="edu-grid">
-          <div class="edu-card reveal">
+          <div class="edu-card reveal spotlight-card">
             <h3 class="edu-school">University Department, Rajasthan Technical University, Kota</h3>
             <p class="edu-degree">B.Tech — Information Technology</p>
             <div class="edu-meta">
@@ -461,7 +472,7 @@
               <span class="edu-score">CGPA: 8.63 / 10</span>
             </div>
           </div>
-          <div class="edu-card reveal">
+          <div class="edu-card reveal spotlight-card">
             <h3 class="edu-school">D.A.V. Public School, Kota</h3>
             <p class="edu-degree">CBSE — Class XII</p>
             <div class="edu-meta">
@@ -476,36 +487,35 @@
     <!-- ===================== CONTACT ===================== -->
     <section class="section" id="contact">
       <div class="container contact-container">
-        <h2 class="section-title reveal"><span class="section-num">07.</span> Let's Talk</h2>
+        <h2 class="section-title reveal"><span class="section-num">07</span> Let's Talk</h2>
         <p class="contact-text reveal">
           I'm actively looking for <strong>AI Engineer / SDE roles in GenAI and agentic systems</strong>
           at top-tier product companies. If you're building something ambitious, I'd love to hear about it.
         </p>
         <div class="contact-cards">
-          <a class="contact-card reveal" href="mailto:ritishkhandelwal89@gmail.com">
+          <a class="contact-card reveal spotlight-card" href="mailto:ritishkhandelwal89@gmail.com">
             <span class="contact-icon">✉️</span>
             <span class="contact-label">Email</span>
             <span class="contact-value">ritishkhandelwal89@gmail.com</span>
           </a>
-          <a class="contact-card reveal" href="tel:+917023188378">
+          <a class="contact-card reveal spotlight-card" href="tel:+917023188378">
             <span class="contact-icon">📱</span>
             <span class="contact-label">Phone</span>
             <span class="contact-value">+91-7023188378</span>
           </a>
-          <!-- TODO: Replace with your actual LinkedIn URL -->
-          <a class="contact-card reveal" href="https://www.linkedin.com/in/ritish-khandelwal" target="_blank" rel="noopener">
+          <a class="contact-card reveal spotlight-card" href="https://www.linkedin.com/in/ritish-khandelwal" target="_blank" rel="noopener">
             <span class="contact-icon">💼</span>
             <span class="contact-label">LinkedIn</span>
             <span class="contact-value">Connect with me ↗</span>
           </a>
         </div>
-        <a href="mailto:ritishkhandelwal89@gmail.com" class="btn btn-primary btn-large reveal">Say Hello</a>
+        <a href="mailto:ritishkhandelwal89@gmail.com" class="btn btn-primary btn-large reveal"><span>Say Hello</span></a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Ritish Khandelwal · Built with care, deployed with confidence.</p>
+    <p>© <span id="year"></span> Ritish Khandelwal · Designed &amp; engineered with intent.</p>
   </footer>
 
   <script src="script.js"></script>
