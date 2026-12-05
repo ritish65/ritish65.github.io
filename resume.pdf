@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 5799 >>
+stream
+BT /F2 21 Tf 50 792.0 Td (RITISH KHANDELWAL) Tj ET
+BT /F2 10.5 Tf 50 777.0 Td (AI Engineer - GenAI, Agentic Systems, LLM Infrastructure) Tj ET
+BT /F1 7.6 Tf 50 764.0 Td (ritishkhandelwal89@gmail.com  |  +91-7023188378  |  linkedin.com/in/ritish-khandelwal-96851a1ab  |  ritish65.github.io/portfolio) Tj ET
+1.2 w 50 758.0 m 545 758.0 l S
+BT /F2 9.5 Tf 50 747.0 Td (SUMMARY) Tj ET
+0.6 w 50 742.0 m 545 742.0 l S
+BT /F1 9.2 Tf 50 731.0 Td (Software engineer with ~5 years of production experience at Meditab \(US healthcare IT\), now focused on AI) Tj ET
+BT /F1 9.2 Tf 50 718.5 Td (engineering: agentic systems, RAG pipelines, LLM evaluation, and inference optimization. Builds verifiable systems) Tj ET
+BT /F1 9.2 Tf 50 706.0 Td (- 7 production-style AI projects, 110 automated tests, zero hand-waving.) Tj ET
+BT /F2 9.5 Tf 50 682.5 Td (EXPERIENCE) Tj ET
+0.6 w 50 677.5 m 545 677.5 l S
+BT /F2 9.8 Tf 50 666.5 Td (Senior Programmer Analyst - Meditab Software \(India\) Pvt. Ltd) Tj ET
+BT /F1 8.4 Tf 50 654.5 Td (Feb 2022 - Present | Ahmedabad/Gandhinagar, India) Tj ET
+BT /F1 9.2 Tf 52 641.5 Td (-  Own delivery of revenue-cycle and billing automation modules in Meditab's US healthcare platform - claims) Tj ET
+BT /F1 9.2 Tf 52 629.5 Td (   processing, payment posting, and denial workflows used across 25+ medical specialties.) Tj ET
+BT /F1 9.2 Tf 52 616.0 Td (-  Build and maintain backend services in C#/.NET and SQL Server for high-volume claim processing - validation) Tj ET
+BT /F1 9.2 Tf 52 604.0 Td (   rules, payer-specific business logic, and reconciliation pipelines.) Tj ET
+BT /F1 9.2 Tf 52 590.5 Td (-  Automated recurring finance and billing operations, eliminating repetitive manual work for operations teams and) Tj ET
+BT /F1 9.2 Tf 52 578.5 Td (   reducing processing errors.) Tj ET
+BT /F1 9.2 Tf 52 565.0 Td (-  Driving AI adoption: prototyped LLM-powered tooling for documentation and claims automation - extraction) Tj ET
+BT /F1 9.2 Tf 52 553.0 Td (   pipelines, output validation, human-review routing - in a HIPAA-conscious environment.) Tj ET
+BT /F1 9.2 Tf 52 539.5 Td (-  Introduced evaluation-first AI practices: regression eval sets, prompt versioning, output guardrails - so GenAI) Tj ET
+BT /F1 9.2 Tf 52 527.5 Td (   features ship safely in compliance-sensitive workflows.) Tj ET
+BT /F2 9.5 Tf 50 503.0 Td (SELECTED AI PROJECTS  \(ALL RUNNABLE, TESTED - GITHUB.COM/RITISH65/PORTFOLIO\)) Tj ET
+0.6 w 50 498.0 m 545 498.0 l S
+BT /F2 9.4 Tf 50 487.0 Td (Agent Platform - MCP, Memory & Context Engineering) Tj ET
+BT /F1 8.8 Tf 58 475.5 Td (Real Model Context Protocol implementation \(JSON-RPC 2.0 over stdio\): handshake, dynamic tool discovery,) Tj ET
+BT /F1 8.8 Tf 58 464.7 Td (schema-validated invocation. Two-system agent memory with decay, token-budgeted context compaction, streaming) Tj ET
+BT /F1 8.8 Tf 58 453.9 Td (responses.) Tj ET
+BT /F2 9.4 Tf 50 441.1 Td (LLM Inference Engine - Continuous Batching & KV Cache) Tj ET
+BT /F1 8.8 Tf 58 429.6 Td (Iteration-level continuous batching vs naive static batching: 3.3x lower TTFT, 2.1x throughput. PagedAttention-style) Tj ET
+BT /F1 8.8 Tf 58 418.8 Td (block memory, admission control, TTFT/TPOT/p99 benchmarking.) Tj ET
+BT /F2 9.4 Tf 50 406.0 Td (Medical Knowledge RAG Platform) Tj ET
+BT /F1 8.8 Tf 58 394.5 Td (Hybrid retrieval \(dense + from-scratch BM25 + reciprocal rank fusion + reranker\), query rewriting, eval gate: 1.0) Tj ET
+BT /F1 8.8 Tf 58 383.7 Td (hit-rate@5, 1.0 MRR, 1.0 citation validity.) Tj ET
+BT /F2 9.4 Tf 50 370.9 Td (Agentic Clinical Documentation Assistant) Tj ET
+BT /F1 8.8 Tf 58 359.4 Td (Custom state-graph runtime; planner-extractor-drafter-critic self-correction loop, human-in-the-loop checkpoint,) Tj ET
+BT /F1 8.8 Tf 58 348.6 Td (negation-aware clinical NLP, ICD-10 and drug-interaction tools.) Tj ET
+BT /F2 9.4 Tf 50 335.8 Td (LLMOps & Guardrails Toolkit) Tj ET
+BT /F1 8.8 Tf 58 324.3 Td (Versioned prompt registry, eval harness with ship gates, PII redaction with Luhn validation, hallucination detection) Tj ET
+BT /F1 8.8 Tf 58 313.5 Td (via numeric/entity fidelity, cost/latency observability.) Tj ET
+BT /F2 9.4 Tf 50 300.7 Td (Intelligent Claims Processing Automation) Tj ET
+BT /F1 8.8 Tf 58 289.2 Td (Confidence-scored extraction, CMS-spec NPI check-digit validation, duplicate detection, explainable) Tj ET
+BT /F1 8.8 Tf 58 278.4 Td (auto-approve/review/reject routing.) Tj ET
+BT /F2 9.4 Tf 50 265.6 Td (Fine-tuning Data Pipeline) Tj ET
+BT /F1 8.8 Tf 58 254.1 Td (Quality filtering, shingle near-dedup, PII scrubbing, train/eval contamination detection, regression-aware ship) Tj ET
+BT /F1 8.8 Tf 58 243.3 Td (verdicts.) Tj ET
+BT /F2 9.5 Tf 50 219.5 Td (SKILLS) Tj ET
+0.6 w 50 214.5 m 545 214.5 l S
+BT /F2 9.2 Tf 50 203.5 Td (GenAI & Agentic:) Tj ET
+BT /F1 8.8 Tf 168 203.5 Td (LLM orchestration, MCP, tool use, multi-agent systems, agent memory, context engineering,) Tj ET
+BT /F1 8.8 Tf 168 192.5 Td (RAG, prompt engineering, evals, guardrails) Tj ET
+BT /F2 9.2 Tf 50 179.5 Td (LLM Systems & Inference:) Tj ET
+BT /F1 8.8 Tf 168 179.5 Td (continuous batching, KV-cache management, TTFT/TPOT optimization, streaming, observability) Tj ET
+BT /F2 9.2 Tf 50 166.5 Td (Backend:) Tj ET
+BT /F1 8.8 Tf 168 166.5 Td (Python, C#/.NET, REST APIs, SQL Server, PostgreSQL, data pipelines) Tj ET
+BT /F2 9.2 Tf 50 153.5 Td (Cloud & Tools:) Tj ET
+BT /F1 8.8 Tf 168 153.5 Td (Azure, Git, Docker basics, pytest, CI mindset) Tj ET
+BT /F2 9.5 Tf 50 129.5 Td (EDUCATION) Tj ET
+0.6 w 50 124.5 m 545 124.5 l S
+BT /F2 9.2 Tf 50 113.5 Td (B.Tech, Information Technology - Rajasthan Technical University, Kota) Tj ET
+BT /F1 8.6 Tf 50 102.0 Td (2018 - 2022 | CGPA 8.63/10) Tj ET
+BT /F2 9.2 Tf 50 88.5 Td (CBSE Class XII - D.A.V. Public School, Kota) Tj ET
+BT /F1 8.6 Tf 50 77.0 Td (2017 - 2018 | 76.6%) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000006102 00000 n 
+0000006172 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6247
+%%EOF
