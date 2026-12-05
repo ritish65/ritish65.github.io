@@ -45,14 +45,15 @@ python projects/claims_automation/demo.py     # claims auto-adjudication batch
 
 Other spots are marked with `TODO` / `NOTE` comments in `index.html`.
 
-## Deploy (free options)
+## Deployment — LIVE
 
-| Host | How |
-|------|-----|
-| **GitHub Pages** | Push this folder to a repo → Settings → Pages → deploy from `main` branch root. Free `username.github.io` URL. |
-| **Netlify** | Drag this folder onto app.netlify.com/drop. Instant URL, free HTTPS. |
-| **Vercel** | `npx vercel` in this folder, or import the repo. |
-| **Cloudflare Pages** | Connect repo, no build command needed, output dir = root. |
+**Live at: https://ritish65.github.io/portfolio/** (GitHub Pages, auto-deploys on every push to `main`)
+
+Repo: https://github.com/ritish65/portfolio
+
+To update: edit files → `git add -A && git commit -m "..." && git push` — the site redeploys in ~1 minute.
+
+> Note: your older TypeScript portfolio still lives in the separate `ritish65.github.io` repo and serves the root domain. If you want THIS portfolio at the root domain instead, either replace that repo's content or move this one there — but back up the old one first.
 
 ## Customizing
 
